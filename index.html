@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StitchVault Privacy Policy</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; }
+        h1, h2 { color: #3F51B5; border-bottom: 2px solid #EEE; padding-bottom: 5px; }
+        table { border-collapse: collapse; width: 100%; margin: 20px 0; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; font-size: 14px; }
+        th { background-color: #f2f2f2; color: #3F51B5; }
+    </style>
+</head>
+<body>
+    <h1>Privacy Policy for StitchVault – Offline Boutique Manager</h1>
+    <p><strong>Last Updated:</strong> November 20, 2025</p>
+
+    <h2>1. Core Principle: Offline-First Data Storage</h2>
+    <p>The fundamental principle of the StitchVault application is that <strong>we do not collect, transmit, share, or store any user-generated content or personal data on external servers or clouds.</strong></p>
+    <p>All information you input into The App is stored exclusively on the <strong>local storage of the device</strong> where The App is installed (using a local database file).</p>
+    
+    <h2>2. Information We Collect and Store Locally</h2>
+    <p>As a business management tool, The App is designed to collect and store necessary business records on your device. This data includes Personally Identifiable Information (PII) belonging to your clients.</p>
+    <table>
+        <tr><th>Data Category</th><th>Data Type Stored</th><th>Purpose</th><th>Collection Method</th><th>Storage Location</th></tr>
+        <tr><td><strong>Customer PII</strong></td><td>Name, Phone Number, Email Address, Physical Address.</td><td>Essential for order fulfillment, contacting clients, and record-keeping.</td><td>Directly entered by the user (boutique owner).</td><td>Local device database (SQLite/Drift).</td></tr>
+        <tr><td><strong>Business Records</strong></td><td>Fabric Inventory (SKU, quantity, price), Order Details (Description, Price, Status, Total Price).</td><td>Core functionality of the app (CRUD operations).</td><td>Directly entered by the user (boutique owner).</td><td>Local device database (SQLite/Drift).</td></tr>
+        <tr><td><strong>User Assets</strong></td><td>Image files (e.g., photos of fabrics/orders).</td><td>Visual identification of inventory and orders.</td><td>Captured via the device camera or selected from the device gallery.</td><td>Local device application folder.</td></tr>
+    </table>
+
+    <h2>3. Data Collection and Sharing (Google Play Data Safety Disclosure)</h2>
+    <p><strong>The App does NOT share any of the locally stored data with any third parties, nor does it initiate any data transmission over the internet.</strong></p>
+    <table>
+        <tr><th>Data Collection Detail</th><th>Disclosure</th></tr>
+        <tr><td><strong>Data Collection</strong></td><td>No data is collected by the developer or transmitted outside the local device storage.</td></tr>
+        <tr><td><strong>Data Sharing</strong></td><td>None. Data is not shared with any third-party services, analytics platforms, or advertising partners.</td></tr>
+        <tr><td><strong>Data Processing</strong></td><td>Data is processed locally to generate dashboard metrics (revenue, order counts) and for sorting/filtering lists.</td></tr>
+    </table>
+
+    <h2>4. Third-Party Access (Required Permissions)</h2>
+    <p>The App requires specific native permissions to function properly.</p>
+    <table>
+        <tr><th>Permission Requested</th><th>Purpose and Data Accessed</th></tr>
+        <tr><td><strong>Camera & Photos/Media (Storage)</strong></td><td>To allow the user to select or capture images of fabrics and products for storage within the local inventory database.</td></tr>
+        <tr><td><strong>Manage External Storage (Android)</strong></td><td>Required only to allow the user to manually select a directory to export and save a full database backup (.sqlite file and images) to a <strong>user-designated local folder</strong> on the device. <strong>The App does not initiate any transfer to cloud services.</strong></td></tr>
+    </table>
+
+    <h2>5. Data Security and User Control</h2>
+    <p><strong>Security:</strong> Data is protected by the inherent security of the device's operating system and platform.</p>
+    <p><strong>User Control and Deletion:</strong> As the App is offline-first, the user (boutique owner) has full control over all stored data.</p>
+    <ul>
+        <li>Data can be deleted instantly via the "Delete Customer," "Delete Fabric," or "Delete Order" functions within The App.</li>
+        <li>The "Clear All App Data" function in the Settings menu permanently deletes the entire local database file.</li>
+        <li>To fully remove all data, the user must <strong>uninstall The App</strong> from their device.</li>
+    </ul>
+
+    <h2>6. Policy Changes</h2>
+    <p>This Privacy Policy may be updated from time to time. We will notify you of any changes by posting the new Privacy Policy within The App or on our official website/listing prior to the change becoming effective.</p>
+
+    <h2>7. Contact Us</h2>
+    <p>If you have any questions or concerns regarding this Privacy Policy, please contact us at the developer email address provided on the Google Play Store listing page.</p>
+
+    <p><em>(End of Policy)</em></p>
+</body>
+</html>
